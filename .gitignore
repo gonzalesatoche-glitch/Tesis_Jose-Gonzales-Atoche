@@ -1,0 +1,9 @@
+*.png
+*.csv
+*.data
+dataset
+Transformaciones
+Scratches
+Extensions
+PCA_PT_IRIS.ipynb
+RF_V3.ipynb
